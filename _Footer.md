@@ -4,9 +4,9 @@ RAIN’s AI marketing tool aids business owners in autonomizing their marketing 
 ***
 ## Ethical Business Plan
 ***
-###1.A. Company Name: RAIN AI Company 
+# 1.A. Company Name: RAIN AI Company 
 
-#1.B. Long-Term Vision Statement 
+## 1.B. Long-Term Vision Statement 
 
 1.B.1 Goals: RAIN AI strives for users’ to automate their businesses in order to help them cut down costs and increase productivity, and to maximize company revenue. By providing this product, the company allows businesses not to be dependent on external companies that help with marketing or the statistics of data. Another major goal is to continue creating various functions that expand on our AI marketing tool to draw in a wide variety of customers. Moreover we wish to optimize the tool so that it may be used for a differing range of businesses. 
 
