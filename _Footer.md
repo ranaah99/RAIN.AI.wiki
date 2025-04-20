@@ -98,3 +98,16 @@ Society | Mid | Mid | Low | High
 Who would be involved in helping to design this safeguard (will you have ethical experts or context experts and how will you find them).
 How you would implement the safeguard(s)
 Can you measure its effectiveness and if so how?
+
+***
+
+##Cultural Policy
+2.A. Core Values - At RAIN AI our main goal is to maintain our principles as an AI powered company. We care deeply about the impact that our product will have on people's lives especially in regards to job security. One of the biggest concerns that comes from the rise of Artificial Intelligence is job displacement, and with a marketing AI tool we have a responsibility to the people. Here at RAIN AI, we strive to not deprive anyone of employment, but rather provide them the tools they need to succeed. We merely hope to provide these marketing tools to businesses who do not have the resources to employ individuals for marketing and have to do it themselves. Moreover, we value accessibility; RAIN AI’s tool is built to be used by people of various backgrounds and experiences. Our interface is created to be simplistic, but to also be inclusive of people with different needs. Finally, RAIN AI maintains its transparency with the data collection of user’s information about their businesses and business statistics. We uphold that we can retain our level of quality whilst not exploiting the transparent areas of privacy to better train our AI. 
+2.B. Motivation - RAIN AI values creativity overall. While our AI can do a great deal of things, it lacks the ingenuity of human creativity. We wish that our AI can serve as both a place of new ideas, but also something that builds the foundation of innovation that people can work off of. We wish to retain human creativity in the midst of Artificial Intelligence. On the other hand, RAIN AI fears not being held accountable for how we gather the information that we used to create and improve our products. Many companies skirt around user’s boundaries of their right to privacy, but here we aspire to never make users uncomfortable with our clauses on how data is gathered for their marketing tool and how they can easily stop this process.  
+2.C. Summary: 
+       Accessibility
+       Responsibility
+       Efficiency
+       Efficacy
+       Transparency
+       Creativity
