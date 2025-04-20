@@ -114,3 +114,21 @@ Can you measure its effectiveness and if so how?
        Efficacy
        Transparency
        Creativity
+
+***
+## Ethics Policy
+***
+
+3.A. Core Items
+
+At RAIN AI, we believe that building ethical technology is not just a checkbox, it is a responsibility. Our goal is to create marketing tools that empower businesses without compromising human values. That starts with how we handle data, design our AI, and treat the people who use our platform.
+1.Data Privacy Is Non-Negotiable
+We understand that data is personal. That is why we only collect what users agree to share, and we are clear about how it is used. Users can view, download, or delete their information at any time. We follow GDPR and CCPA standards not just because we have to but because people deserve control over their own data.
+2.Fairness Built Into the AI
+AI should serve everyone equally. We are committed to identifying and removing bias in our algorithms through regular audits and collaborations with external AI ethics experts. We know biased data can lead to unfair outcomes, so we do not leave fairness to chance.
+3. Transparency in Every Step
+We are open about how AI makes decisions. When our tool creates a recommendation or ad, users will know it. No hidden algorithms. No secret influence. Just clear, explainable AI that our users can trust.
+4.Safe, Secure, and Accountable
+All data is encrypted and hosted on secure offshore servers. We run frequent security checks and limit access to trained professionals only. But more than that, we’ve built systems for people user and employees alike to speak up if they notice something wrong. Anonymous reporting and ethical oversight are built into our culture.
+5. Continuous Learning 
+We train our team regularly on data ethics, privacy, and AI safety. We are not perfect but we are committed to listening, learning, and improving every step of the way.
