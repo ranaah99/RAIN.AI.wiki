@@ -103,11 +103,11 @@ Can you measure its effectiveness and if so how?
 ## Cultural Policy
 ***
 
-2.A. Core Values - At RAIN AI our main goal is to maintain our principles as an AI powered company. We care deeply about the impact that our product will have on people's lives especially in regards to job security. One of the biggest concerns that comes from the rise of Artificial Intelligence is job displacement, and with a marketing AI tool we have a responsibility to the people. Here at RAIN AI, we strive to not deprive anyone of employment, but rather provide them the tools they need to succeed. We merely hope to provide these marketing tools to businesses who do not have the resources to employ individuals for marketing and have to do it themselves. Moreover, we value accessibility; RAIN AI’s tool is built to be used by people of various backgrounds and experiences. Our interface is created to be simplistic, but to also be inclusive of people with different needs. Finally, RAIN AI maintains its transparency with the data collection of user’s information about their businesses and business statistics. We uphold that we can retain our level of quality whilst not exploiting the transparent areas of privacy to better train our AI. 
+**2.A. Core Values**: At RAIN AI our main goal is to maintain our principles as an AI powered company. We care deeply about the impact that our product will have on people's lives especially in regards to job security. One of the biggest concerns that comes from the rise of Artificial Intelligence is job displacement, and with a marketing AI tool we have a responsibility to the people. Here at RAIN AI, we strive to not deprive anyone of employment, but rather provide them the tools they need to succeed. We merely hope to provide these marketing tools to businesses who do not have the resources to employ individuals for marketing and have to do it themselves. Moreover, we value accessibility; RAIN AI’s tool is built to be used by people of various backgrounds and experiences. Our interface is created to be simplistic, but to also be inclusive of people with different needs. Finally, RAIN AI maintains its transparency with the data collection of user’s information about their businesses and business statistics. We uphold that we can retain our level of quality whilst not exploiting the transparent areas of privacy to better train our AI. 
 
-2.B. Motivation - RAIN AI values creativity overall. While our AI can do a great deal of things, it lacks the ingenuity of human creativity. We wish that our AI can serve as both a place of new ideas, but also something that builds the foundation of innovation that people can work off of. We wish to retain human creativity in the midst of Artificial Intelligence. On the other hand, RAIN AI fears not being held accountable for how we gather the information that we used to create and improve our products. Many companies skirt around user’s boundaries of their right to privacy, but here we aspire to never make users uncomfortable with our clauses on how data is gathered for their marketing tool and how they can easily stop this process.  
+**2.B. Motivation**: RAIN AI values creativity overall. While our AI can do a great deal of things, it lacks the ingenuity of human creativity. We wish that our AI can serve as both a place of new ideas, but also something that builds the foundation of innovation that people can work off of. We wish to retain human creativity in the midst of Artificial Intelligence. On the other hand, RAIN AI fears not being held accountable for how we gather the information that we used to create and improve our products. Many companies skirt around user’s boundaries of their right to privacy, but here we aspire to never make users uncomfortable with our clauses on how data is gathered for their marketing tool and how they can easily stop this process.  
 
-2.C. Summary: 
+**2.C. Summary:** 
        Accessibility
        Responsibility
        Efficiency
@@ -119,16 +119,14 @@ Can you measure its effectiveness and if so how?
 ## Ethics Policy
 ***
 
-3.A. Core Items
-
-At RAIN AI, we believe that building ethical technology is not just a checkbox, it is a responsibility. Our goal is to create marketing tools that empower businesses without compromising human values. That starts with how we handle data, design our AI, and treat the people who use our platform.
-1.Data Privacy Is Non-Negotiable
+**3.A. Core Items:** At RAIN AI, we believe that building ethical technology is not just a checkbox, it is a responsibility. Our goal is to create marketing tools that empower businesses without compromising human values. That starts with how we handle data, design our AI, and treat the people who use our platform.
+1. Data Privacy Is Non-Negotiable
 We understand that data is personal. That is why we only collect what users agree to share, and we are clear about how it is used. Users can view, download, or delete their information at any time. We follow GDPR and CCPA standards not just because we have to but because people deserve control over their own data.
-2.Fairness Built Into the AI
+2. Fairness Built Into the AI
 AI should serve everyone equally. We are committed to identifying and removing bias in our algorithms through regular audits and collaborations with external AI ethics experts. We know biased data can lead to unfair outcomes, so we do not leave fairness to chance.
 3. Transparency in Every Step
 We are open about how AI makes decisions. When our tool creates a recommendation or ad, users will know it. No hidden algorithms. No secret influence. Just clear, explainable AI that our users can trust.
-4.Safe, Secure, and Accountable
+4. Safe, Secure, and Accountable
 All data is encrypted and hosted on secure offshore servers. We run frequent security checks and limit access to trained professionals only. But more than that, we’ve built systems for people user and employees alike to speak up if they notice something wrong. Anonymous reporting and ethical oversight are built into our culture.
 5. Continuous Learning 
 We train our team regularly on data ethics, privacy, and AI safety. We are not perfect but we are committed to listening, learning, and improving every step of the way.
