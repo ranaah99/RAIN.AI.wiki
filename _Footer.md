@@ -1,4 +1,4 @@
-# 5: References
+# References
 [1] K. Granville, "Facebook and Cambridge Analytica: What You Need to Know as Fallout Widens," The New York Times, Mar. 19, 2018. [Online]. Available: https://www.nytimes.com/2018/03/19/technology/facebook-cambridge-analytica-explained.html.
 
 [2] H. Nissenbaum, Privacy in Context: Technology, Policy, and the Integrity of Social Life. Stanford, CA, USA: Stanford Univ. Press, 2010.
