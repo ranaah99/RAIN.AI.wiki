@@ -10,3 +10,6 @@
 [5] M. BRKAN and G. BONNET, “Legal and Technical Feasibility of the GDPR’s Quest for Explanation of Algorithmic Decisions: of Black Boxes, White Boxes and Fata Morganas,” European Journal of RiskRegulation, cambridge.org. https://www.cambridge.org/core/journals/ european-journal-of-risk-regulation/article/legal-and-technical-feasibility-of-the-gdprs-quest-for-explanation-of-algorithmic-decisions-of-black-boxes-white-boxes-and-fata-morganas/7324CDE80A300179C170C5BA8CA7E851(accessed Mar. 9 2025)
 
 [6] Dastin, J. (2018). Amazon Scraps Secret AI Recruiting Tool That Showed Bias Against Women. Reuters. Retrieved from[https://www.reuters.com/article/us-amazon-com-jobs-id USKCN1MK08G](https://www.reuters.com/article/us-amazon-com-jobs-idUSKCN1MK08G).
+
+# Youtube Video Presentation
+https://www.youtube.com/watch?v=dfxoCxiSfQI
